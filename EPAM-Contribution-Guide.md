@@ -6,6 +6,12 @@ You have to:
 2. Select a task
 3. Create new branch for selected task. Name of the branch must contains issue id
 
+##How to create branch for task?
+1. git remote add upstream https://github.com/hibernate/hibernate-ogm.git
+2. git checkout upstream/master
+3. git checkout -b OGM-<task number>-<task title>
+
+
 ## Contribution guide from Hibernate OGM
 Before contribution, please read [guide from Hibernate OGM team](http://hibernate.org/ogm/contribute/). 
 
