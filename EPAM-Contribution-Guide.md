@@ -6,7 +6,13 @@ You have to:
 2. Select a task
 3. Create new branch for selected task. Name of the branch must contains issue id
 
-##How to create branch for task?
+##Branch policy
+Rules of branch policy are :
+1. create branch that linked with branch **hibernate:master**. The branch is "clean copy" and contains commits for preparing PR only. The clean-copy-branch must contains clear history. The clean-copy-branch must not contains merge commits. 
+2. create branch that linked with clean-copy-branch. The branch is "draft". Name of the branch must contains suffix "dev". "Draft" branch can contains all that developer needs.
+3. code changes is moved from draft-branch to clear-copy-branch by PR with squashing commits. In this way, clear-copy-branch must be protected from direct push
+
+### creation of "clear-copy-branch"
 1. git remote add upstream https://github.com/hibernate/hibernate-ogm.git
 2. git checkout upstream/master
 3. git checkout -b OGM-task number-task title
