@@ -25,5 +25,8 @@ Before contribution, please read [guide from Hibernate OGM team](http://hibernat
 1. Please, remove the dot after the JIRA issue from the commit message, We simply write OGM-385 (and not OGM-385.)
 
 ## useful links
-1.https://www.youtube.com/watch?v=GgQzwDymLrc
-2.https://www.youtube.com/watch?v=hzpXDHrT72E
+1. https://www.youtube.com/watch?v=GgQzwDymLrc
+2. https://www.youtube.com/watch?v=hzpXDHrT72E
+
+## troubleshooting
+1. the project not build by JDK 9. Use JDK 1.8
