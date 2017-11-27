@@ -5,7 +5,7 @@ You have to:
 2. Select a task
 3. Create a new branch for the selected task. The name of the branch must contain an id of the issue
 
-##Branch policy
+## Branch policy
 The rules of the branch policy are:
 1. Create a branch that is linked with the branch **hibernate:master**. The new branch is a "clean copy" branch and it can only contain the commits for preparing the PR. The clean-copy-branch must have clear history. The clean-copy-branch must not contain merged commits. 
 2. Create a branch that is linked with the clean-copy-branch. This branch is the "draft" branch. The name of the branch must contain the suffix "dev". The "Draft" branch can contain any changes made by a developer.
