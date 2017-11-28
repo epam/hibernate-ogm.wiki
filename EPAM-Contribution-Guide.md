@@ -22,6 +22,7 @@ Before contribution, please read [the guide from Hibernate OGM team](http://hibe
 
 ## Commit formalization rules
 1. Please, remove the dot after the JIRA issue from the commit message, eg. OGM-385 (and not OGM-385.)
+2. Format corrections extract to separate commit
 
 ## Useful links
 1. https://www.youtube.com/watch?v=GgQzwDymLrc
