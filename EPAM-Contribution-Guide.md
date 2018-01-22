@@ -13,8 +13,9 @@ The rules of the branch policy are:
 
 ### Creation of the "clean-copy-branch"
 1. git remote add upstream https://github.com/hibernate/hibernate-ogm.git
-2. git checkout upstream/master
-3. git checkout -b OGM-task number-task title
+2. git fetch --all
+3. git checkout upstream/master
+4. git checkout -b OGM-task number-task title
 
 
 ## Contribution guide from the Hibernate OGM
