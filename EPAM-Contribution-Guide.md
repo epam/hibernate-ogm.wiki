@@ -25,6 +25,9 @@ Before contribution, please read [the guide from Hibernate OGM team](http://hibe
 1. Please, remove the dot after the JIRA issue from the commit message, eg. OGM-385 (and not OGM-385.)
 2. Format corrections extract to separate commit
 
+## Useful commands
+1. Command for build given module : mvn clean install -pl <module-name> -am  
+
 ## Useful links
 1. https://www.youtube.com/watch?v=GgQzwDymLrc
 2. https://www.youtube.com/watch?v=hzpXDHrT72E
