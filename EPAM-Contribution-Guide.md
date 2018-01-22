@@ -26,7 +26,7 @@ Before contribution, please read [the guide from Hibernate OGM team](http://hibe
 2. Format corrections extract to separate commit
 
 ## Useful commands
-1. Command for build given module : mvn clean install -pl <module-name> -am  
+1. Command for build given module : `mvn clean install -pl <module-name> -am`  
 
 ## Useful links
 1. https://www.youtube.com/watch?v=GgQzwDymLrc
