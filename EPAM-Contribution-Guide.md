@@ -11,11 +11,12 @@ The rules of the branch policy are:
 2. Create a branch that is linked with the clean-copy-branch. This branch is the "draft" branch. The name of the branch must contain the suffix "dev". The "Draft" branch can contain any changes made by a developer.
 3. Code changes are moved from the draft-branch to the clean-copy-branch by the PR by squashing the required commits. This way the clean-copy-branch is protected from the direct push.
 
-### Creation of the "clean-copy-branch"
+### Creation of the "clean-copy-branch" and "draft" branch
 1. git remote add upstream https://github.com/hibernate/hibernate-ogm.git
 2. git fetch --all
 3. git checkout upstream/master
 4. git checkout -b OGM-task number-task title
+5. git checkout -b OGM-task number-task title-dev
 
 
 ## Contribution guide from the Hibernate OGM
